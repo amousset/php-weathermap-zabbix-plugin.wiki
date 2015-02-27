@@ -1,1 +1,5 @@
-Welcome to the php-weathermap-zabbix-plugin wiki!
+## Documentation
+
+* [[Installation guide|Installation]]
+* [[Sample configuration]]
+* [[Configuration reference]]
