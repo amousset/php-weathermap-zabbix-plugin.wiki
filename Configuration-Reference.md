@@ -16,7 +16,7 @@ SET zabbix_user username
 SET zabbix_password password
 ```
 
-* `password` : Zabbix password for the given user, you can connect with a *guest* account by omitting this parameter.
+* `password` : Zabbix password for the given [user](#zabbix_user), you can connect with a *guest* account by omitting this parameter.
 
 #### zabbix_url
 
@@ -32,7 +32,7 @@ SET zabbix_url url
 SET post_zabbix_graphs enabled
 ```
 
-* `enabled` : set to `1` to enable the Zabbix integration for overlib graphs, using a specific `OVERLIBGRAPH` syntax.
+* `enabled` : set to `1` to enable the Zabbix integration for overlib graphs, using a specific [OVERLIBGRAPH](#OVERLIBGRAPH) syntax.
 
 #### post_zabbix_graph_link
 
@@ -56,7 +56,7 @@ SET post_zabbix_graph_base_url url
 SET post_zabbix_graph_width width
 ```
 
-* `width` : the graphs width in pixels, use `OVERLIBWIDTH` to improve the positionning of the popup image. This is the width of the actual graph, and the image will be larger.
+* `width` : the graphs width in pixels, use `OVERLIBWIDTH` to improve the positioning of the pop-up image. This is the width of the actual graph, and the image will be larger.
 
 #### post_zabbix_graph_height
 
@@ -64,7 +64,7 @@ SET post_zabbix_graph_width width
 SET post_zabbix_graph_height height
 ```
 
-* `height` : the graph height in pixels, use `OVERLIBHEIGHT` to improve the positionning of the popup image. This is the height of the actual graph, and the image will be larger.
+* `height` : the graph height in pixels, use `OVERLIBHEIGHT` to improve the positioning of the pop-up image. This is the height of the actual graph, and the image will be larger.
 
 #### post_zabbix_graph_period
 
@@ -143,3 +143,7 @@ Same as [OVERLIBGRAPH](#OVERLIBGRAPH), but only for links.
 #### OUTOVERLIBGRAPH
 
 Same as [OVERLIBGRAPH](#OVERLIBGRAPH), but only for links.
+
+#### INFOURL
+
+Can be overridden to be a link to the Zabbix graph configured with [OVERLIBGRAPH](#OVERLIBGRAPH) if [post_zabbix_graph_link](#post_zabbix_graph_link) is set to `1`.
