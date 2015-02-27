@@ -34,3 +34,7 @@ LINK switch-1-switch-2
         TARGET zabbix:name:switch-1:GigabitEthernet0/1-IN:GigabitEthernet0/1-OUT
         NODES switch-1 switch-2
 ```
+
+Sample graph:
+
+![Sample graphs](https://wiki.minet.net/_media/wiki/monitoring/weathermap.png?w=600&tok=91fcb0)
