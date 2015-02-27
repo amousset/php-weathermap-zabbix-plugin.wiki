@@ -121,6 +121,12 @@ For example:
 OVERLIBGRAPH zabbix:name:switch-01:GigabitEthernet3/8
 ```
 
+You can also specify multiple graphs (keep in mind this may go off the screen):
+
+```
+OVERLIBGRAPH zabbix:keyname:hostname:graph_name_1 zabbix:keyname:hostname:graph_name_2
+```
+
 It can also be used with `INOVERLIBGRAPH` and `OUTOVERLIBGRAPH` (for links only):
 
 ```
